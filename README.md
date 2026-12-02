@@ -4,9 +4,9 @@ PostgreSQL ve Makine Öğrenmesi Destekli Satış Tahmini
 
 ## Proje Hakkında
 
-Bu projede, geçmiş satış verilerinden yararlanarak gelecek 7 gün için satış tahmini yapılması amaçlanmıştır. Projeyi geliştirirken PostgreSQL veritabanı ve Python kullanılmıştır. Tahmin işlemleri için Random Forest Regressor algoritması tercih edilmiştir.
+Bu projede, geçmiş satış verilerini kullanarak gelecek 7 günün satışlarını tahmin eden bir sistem geliştirdim. Projeyi Python ve PostgreSQL kullanarak hazırladım. Tahmin işlemlerinde Random Forest Regressor algoritmasını kullandım.
 
-## Kullanılan Teknolojiler
+## Kullandığım Teknolojiler
 
 - Python
 - PostgreSQL
@@ -19,20 +19,20 @@ Bu projede, geçmiş satış verilerinden yararlanarak gelecek 7 gün için sat�
 
 ## Veri Seti
 
-Projede Kaggle üzerinden alınan Store Sales – Time Series Forecasting veri seti kullanılmıştır.
+Projemde Kaggle üzerinden aldığım Store Sales – Time Series Forecasting veri setini kullandım.
 
-Veriler PostgreSQL veritabanına aktarılmıştır. Makine öğrenmesi işlemlerinde veriler doğrudan veritabanından alınarak kullanılmıştır.
+Verileri PostgreSQL veritabanına aktardım. Makine öğrenmesi işlemlerinde verileri doğrudan veritabanından çektim ve model eğitiminde kullandım.
 
 ## Proje Özellikleri
 
-- Satış verilerinin PostgreSQL veritabanında saklanması
-- Verilerin makine öğrenmesi için hazırlanması
-- Random Forest Regressor algoritması ile model eğitimi yapılması
-- Model sonuçlarının MAE, RMSE ve R² değerleriyle değerlendirilmesi
-- Gelecek 7 gün için satış tahminleri oluşturulması
-- Tahmin sonuçlarının PostgreSQL veritabanına kaydedilmesi
-- Streamlit üzerinden grafik ve tablolarla sonuçların gösterilmesi
-- Mağaza ve ürün gruplarına göre filtreleme yapılması
+- Satış verilerini PostgreSQL veritabanında sakladım.
+- Verileri makine öğrenmesi için hazırladım.
+- Random Forest Regressor algoritması ile model eğittim.
+- Model performansını MAE, RMSE ve R² değerleriyle değerlendirdim.
+- Gelecek 7 gün için satış tahminleri oluşturdum.
+- Tahmin sonuçlarını PostgreSQL veritabanına kaydettim.
+- Streamlit kullanarak sonuçları grafik ve tablolarla gösterdim.
+- Mağaza ve ürün gruplarına göre filtreleme özelliği ekledim.
 
 ## Model Performansı
 
@@ -42,7 +42,7 @@ Veriler PostgreSQL veritabanına aktarılmıştır. Makine öğrenmesi işlemler
 | RMSE | 419.9417 |
 | R² | 0.9048 |
 
-Model eğitilirken veriler %80 eğitim ve %20 test olacak şekilde ayrılmıştır.
+Modeli eğitirken verileri %80 eğitim ve %20 test olacak şekilde ayırdım.
 
 ## Proje Klasör Yapısı
 
@@ -69,16 +69,18 @@ SatisTahminSistemi/
 
 ## Kurulum ve Çalıştırma
 
-1. Proje bilgisayara indirilir.
-2. Gerekli Python paketleri yüklenir:
+Projeyi başka bir bilgisayarda çalıştırmak için aşağıdaki adımları izledim:
+
+1. Projeyi GitHub üzerinden bilgisayara indirdim.
+2. Gerekli Python paketlerini yükledim:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-3. PostgreSQL bağlantı bilgileri `.env` dosyasına yazılır.
-4. Kaggle veri setindeki `train.csv` dosyası `data` klasörüne yerleştirilir.
-5. Verileri veritabanına aktarmak için:
+3. PostgreSQL bağlantı bilgilerini `.env` dosyasına ekledim.
+4. Kaggle veri setinden indirdiğim `train.csv` dosyasını `data` klasörüne yerleştirdim.
+5. Verileri veritabanına aktarmak için şu komutu kullandım:
 
 ```bash
 python -m src.data_seed
@@ -96,7 +98,7 @@ python -m src.train_model
 python -m src.predict
 ```
 
-8. Streamlit uygulamasını çalıştırmak için:
+8. Streamlit uygulamasını başlatmak için:
 
 ```bash
 python -m streamlit run app.py
