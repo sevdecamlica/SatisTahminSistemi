@@ -1,0 +1,117 @@
+<mxfile host="Electron">
+  <diagram name="Sayfa-1" id="7mHMphfu7ARpfYISAcFJ">
+    <mxGraphModel dx="1818" dy="1268" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1.2" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="docker" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#36393d;dashed=1;strokeWidth=2;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fontSize=13;" value="&lt;b&gt;DOCKER /&lt;br&gt;DOCKER COMPOSE&lt;/b&gt;" vertex="1">
+          <mxGeometry height="150" width="570" x="260" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-3" edge="1" parent="1" source="B8ZIJsxXXiTdAZJaefXw-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="B8ZIJsxXXiTdAZJaefXw-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;VERİ SETİ&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Satış verileri(CSV)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-5" edge="1" parent="1" source="B8ZIJsxXXiTdAZJaefXw-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="B8ZIJsxXXiTdAZJaefXw-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;PYTHON - data_seed.py&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Verilerin aktarılması&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-7" edge="1" parent="1" source="B8ZIJsxXXiTdAZJaefXw-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="B8ZIJsxXXiTdAZJaefXw-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-33" edge="1" parent="1" source="B8ZIJsxXXiTdAZJaefXw-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;edgeStyle=orthogonalEdgeStyle;entryX=1;entryY=0.5;entryDx=0;entryDy=0;elbow=vertical;libavoidRouting=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="B8ZIJsxXXiTdAZJaefXw-16">
+          <mxGeometry relative="1" x="-0.314" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="400" />
+              <mxPoint x="540" y="1120" />
+            </Array>
+            <mxPoint x="620" y="400" as="sourcePoint" />
+            <mxPoint x="620" y="1120.0000000000005" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-36" connectable="0" parent="B8ZIJsxXXiTdAZJaefXw-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rotation=90;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;Gerçek satış verileri&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1395" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;newEdgeStyle=%7B%22edgeStyle%22%3A%22orthogonalEdgeStyle%22%2C%22rounded%22%3A%220%22%2C%22orthogonalLoop%22%3A%221%22%2C%22jettySize%22%3A%22auto%22%2C%22html%22%3A%221%22%7D;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;POSTGRESQL VERİTABANI&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;sales_data&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-9" edge="1" parent="1" source="B8ZIJsxXXiTdAZJaefXw-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="B8ZIJsxXXiTdAZJaefXw-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;PYTHON - preprocess.py&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Veri temizleme ve özellik hazırlama&amp;nbsp;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-11" edge="1" parent="1" source="B8ZIJsxXXiTdAZJaefXw-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="B8ZIJsxXXiTdAZJaefXw-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;PYTHON - train_model.py&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Random Forest ile model eğitimi ve test&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-13" edge="1" parent="1" source="B8ZIJsxXXiTdAZJaefXw-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="B8ZIJsxXXiTdAZJaefXw-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;EĞİTİLMİŞ MODEL&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;models/sales_model.pkl&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-15" edge="1" parent="1" source="B8ZIJsxXXiTdAZJaefXw-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="B8ZIJsxXXiTdAZJaefXw-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;PYTHON - predict.py&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Gelecek 7 gün için satış tahmini&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-17" edge="1" parent="1" source="B8ZIJsxXXiTdAZJaefXw-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="B8ZIJsxXXiTdAZJaefXw-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;POSTGRESQL VERİTABANI&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;sales_predictions&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-19" edge="1" parent="1" source="B8ZIJsxXXiTdAZJaefXw-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="B8ZIJsxXXiTdAZJaefXw-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;STREAMLIT - app.py&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Grafikler,tablolar,filtreler ve tahmin sonuçları&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;KULLANICI&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="320" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="B8ZIJsxXXiTdAZJaefXw-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;SATIŞ TAHMİN SİSTEMİ - SİSTEM MİMARİSİ&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="680" x="80" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="flask" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;FLASK REST API&lt;br&gt;src/api.py&lt;/font&gt;&lt;br&gt;Satış kayıt sayısı ve tahmin verilerini sunar" vertex="1">
+          <mxGeometry height="80" width="200" x="600" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="swagger" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;b&gt;SWAGGER UI&lt;/b&gt;&lt;br&gt;API dokümantasyonu" vertex="1">
+          <mxGeometry height="60" width="125" x="570" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="postman" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" value="&lt;b&gt;POSTMAN&lt;/b&gt;&lt;br&gt;API testleri" vertex="1">
+          <mxGeometry height="60" width="125" x="715" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="e-count" edge="1" parent="1" source="B8ZIJsxXXiTdAZJaefXw-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jumpStyle=arc;fontSize=12;labelBackgroundColor=default;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="flask" value="Satış kayıt sayısı">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-pred" edge="1" parent="1" source="B8ZIJsxXXiTdAZJaefXw-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jumpStyle=arc;fontSize=12;labelBackgroundColor=default;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="flask" value="Tahmin verileri">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="1000" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-swagger" edge="1" parent="1" source="flask" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jumpStyle=arc;fontSize=12;labelBackgroundColor=default;exitX=0.163;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="swagger" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-postman" edge="1" parent="1" source="postman" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jumpStyle=arc;fontSize=12;labelBackgroundColor=default;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.888;entryY=1;entryDx=0;entryDy=0;" target="flask" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
