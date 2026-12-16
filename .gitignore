@@ -6,3 +6,7 @@ __pycache__/
 .DS_Store
 data/train.csv
 models/sales_model.pkl
+data/
+models/
+__pycache__/
+*.pyc

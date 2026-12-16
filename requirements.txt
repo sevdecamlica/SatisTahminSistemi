@@ -5,3 +5,5 @@ psycopg2-binary
 scikit-learn
 joblib
 python-dotenv
+flask
+flask-swagger-ui
